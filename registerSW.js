@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/feed-personal/sw.js', { scope: '/feed-personal/' })})}
